@@ -1,12 +1,11 @@
-# Encoding Probe
+# Escape Test
 
-&gt; A blockquote with angle brackets.
+Line with JSON unicode escape: a&gt;b and a&lt;b and a&amp;b and arrow -&gt; end
 
-- [ ] **luffy/test.py:123** - A TODO entry with angle brackets: `*args`, `[batch_size, seq_len, head_dim]`
+Line with HTML entity: a&amp;gt;b
 
-git clone &lt;repository-url&gt;
+Line with backslash-u literal: a\u003eb and a\u003cb
 
-&gt; **Note**: This is a note with `&gt;` and `&lt;` and `&amp;` characters.
+Literal comparison: a &lt; b and c &gt; d
 
-- Arrow: `-&gt; Union[str, List[str]]`
-- Comparison: `a &lt; b` and `c &gt; d`
+A blockquote: &gt; hello
